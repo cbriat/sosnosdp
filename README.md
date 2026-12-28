@@ -269,7 +269,9 @@ switched and sampled-data systems under dwell-time constraints*, Automatica 74 (
 parameters using continuous and sampled-data controllers*, Nonlinear Analysis: Hybrid Systems 41 (2021)
 101040. Please cite them if you use these examples.
 
-## License
+## License and credits
 
-MIT, see [LICENSE](LICENSE). SOSTOOLS is distributed separately under its own license (GPL) and is
+<a href="https://github.com/cbriat"><img src="https://raw.githubusercontent.com/cbriat/cbriat/HEAD/logos/svg/t1e-seal-indigo.svg" width="64" height="64" align="right" alt="CB seal"></a>
+
+MIT, see [LICENSE](LICENSE). Copyright (c) 2026 Corentin Briat. SOSNOSDP builds on the work of Papp and Yıldız, Kapelevich, Coey and Vielma (Hypatia), and Skajaa and Ye; see [How to cite](#how-to-cite). SOSTOOLS is distributed separately under its own license (GPL) and is
 not included here.
